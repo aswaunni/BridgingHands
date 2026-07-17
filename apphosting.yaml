@@ -1,0 +1,8 @@
+# App Hosting configuration.
+# Note: This project originally used Firebase but now proxies to an external .NET backend API.
+# Keep this file for reference if migrating to Firebase Hosting in the future.
+
+runConfig:
+  # Increase this value if you'd like to automatically spin up
+  # more instances in response to increased traffic.
+  maxInstances: 1

@@ -1,0 +1,46 @@
+{
+  "placeholderImages": [
+    {
+      "id": "landing-hero",
+      "description": "Community members helping each other.",
+      "imageUrl": "https://images.unsplash.com/photo-1760386129483-9ccf2fbab8e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjb21tdW5pdHklMjBoZWxwfGVufDB8fHx8MTc2MTAyNTg0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "community help"
+    },
+    {
+      "id": "features-image",
+      "description": "Illustration showing diverse community members.",
+      "imageUrl": "https://images.unsplash.com/photo-1757476623286-b0dca9d01219?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkaXZlcnNlJTIwY29tbXVuaXR5fGVufDB8fHx8MTc2MTEyMjE3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "diverse community"
+    },
+    {
+      "id": "user-avatar-1",
+      "description": "User avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEwMzE4OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-avatar-2",
+      "description": "User avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1590086782792-42dd2350140d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEwMzE4OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-avatar-3",
+      "description": "User avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEwMzE4OTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "request-image-1",
+      "description": "Image for a request",
+      "imageUrl": "https://images.unsplash.com/photo-1683316924890-6a8c5ab10d29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxnYXJkZW5pbmclMjBoZWxwfGVufDB8fHx8MTc2MTEyMjE3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gardening help"
+    },
+    {
+      "id": "request-image-2",
+      "description": "Image for a request",
+      "imageUrl": "https://images.unsplash.com/photo-1600725935160-f67ee4f6084a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtb3ZpbmclMjBib3hlc3xlbnwwfHx8fDE3NjExMjIxNzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "moving boxes"
+    }
+  ]
+}
